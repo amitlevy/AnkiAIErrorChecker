@@ -4,7 +4,7 @@ Scan Anki flashcards for factual, logical, and mathematical errors using Gemini 
 
 ## Warnings
 
-**Cost**: Processing ~5,000 cards (3,000 notes) costed me approximately **$35 USD**. Start with `--dry-run` to test on 10 notes first.
+**Cost**: Processing ~5,000 cards (3,000 notes) costed me approximately **$35 USD**. Start with `--dry-run` to test on 10 notes first, cost estimate might not be reliable, check OpenRouter.
 
 **False positives**: The model may flag quoted text, intentional simplifications, or recent information. Review flagged cards manually.
 
